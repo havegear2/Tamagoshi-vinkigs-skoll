@@ -1,72 +1,16 @@
-<!DOCTYPE html><html lang="pt-BR"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no"><title>Tamagoshi Vinkigs - Skoll</title><link rel="stylesheet" href="style.css"></head><body>
-<div id="app">
- <section id="capa" class="tela">
-  <img class="fundo" src="fundo-noite.gif" alt="">
-  <div class="veu"></div>
-  <div class="capa-topo"><h1><span class="t1">VINKIGS</span><span class="t2">TAMAGOSHI</span></h1><p class="sub">Skoll \u2022 O Lobo que Persegue o Sol</p></div>
-  <img class="capa-skoll" src="skoll_novo_base.png" alt="Skoll">
-  <div class="capa-botoes">
-   <button class="gold-btn grande" onclick="novoJogo()">\u25b6 NOVO JOGO</button>
-   <button class="btn-continuar grande" onclick="continuarJogo()">\u25b6 CONTINUAR</button>
-   <button class="btn-opcoes-capa grande" onclick="abrirOpcoes()">\u2699 OP\u00c7\u00d5ES</button>
-   <p class="nota-capa">Seu Vinkig nunca morre \u2022 S\u00f3 fica doente e pode ser curado</p>
-  </div>
- </section>
- <section id="tutorial" class="tela hidden">
-  <img class="fundo" src="fundo-dia.gif" alt=""><div class="veu leve"></div>
-  <h1 class="titulo-tela">Como cuidar do Skoll</h1>
-  <div class="card">
-   <p><b>Seu companheiro precisa de aten\u00e7\u00e3o todos os dias. Cuide dele com carinho:</b></p>
-   <ul class="lista-tutorial">
-    <li>\U0001f356 Alimente \u2014 mantenha a fome sob controle.</li>
-    <li>\U0001f9fd Banho \u2014 higiene deixa Skoll saud\u00e1vel.</li>
-    <li>\U0001f3ae Brinque \u2014 divers\u00e3o deixa o dia mais leve.</li>
-    <li>\U0001f4a4 Dormir \u2014 energia para perseguir o sol.</li>
-    <li>\U0001f48a Curar \u2014 se ficar doente, ele pode se recuperar.</li>
-   </ul>
-   <p class="destaque">Skoll nunca morre. Ele s\u00f3 precisa de voc\u00ea.</p>
-  </div>
-  <button class="gold-btn grande rodape" onclick="mostrarTela('nome')">ENTENDI</button>
- </section>
- <section id="nome" class="tela hidden">
-  <img class="fundo" src="fundo-dia.gif" alt=""><div class="veu leve"></div>
-  <h1 class="titulo-tela claro">SAL\u00c3O DE ODIN</h1>
-  <div class="card centro">
-   <div class="emoji-grande">\U0001f43a</div><h2>D\u00ca UM NOME AO SEU VINKIG</h2>
-   <label class="rotulo" for="pet-name">Nome do Vinkig</label>
-   <input id="pet-name" class="name-input" maxlength="24" value="Skoll">
-   <p class="miudo">O nome ficar\u00e1 salvo nesta jornada.</p>
-   <button class="gold-btn grande" onclick="comecarJornada()">COME\u00c7AR A JORNADA</button>
-  </div>
- </section>
- <section id="jogo" class="tela hidden">
-  <img id="fundo-jogo" class="fundo" src="fundo-dia.gif" alt="">
-  <main id="jogo-main">
-   <div id="topo"></div>
-   <div id="barras" class="status-panel"></div>
-   <div id="palco">
-    <div id="astro"></div><div id="ceu-extra"></div>
-    <div id="balao"></div>
-    <div id="skoll-wrap"><div id="efeitos"></div><div id="skoll-anim"><img id="skoll" src="skoll_novo_base.png" alt="Skoll"><img id="skoll-extra" class="hidden" alt=""></div><div id="sombra"></div><p id="forma"></p></div>
-    <div id="bolhas" class="hidden">\U0001fae7 \U0001fae7 \U0001fae7</div>
-   </div>
-   <div id="saude"></div>
-   <p id="msg" role="status"></p>
-   <button id="btn-acordar" class="gold-btn grande hidden" onclick="acordarSkoll()">\u23f0 Acordar o Skoll</button>
-   <div id="botoes">
-    <button class="action-btn" onclick="acao('comer')">\U0001f356<br>Comer<br><span>+5 Energia</span></button>
-    <button class="action-btn" id="btn-banho" onclick="acao('banho')">\U0001f9fd<br>Banho</button>
-    <button class="action-btn" id="btn-brincar" onclick="acao('brincar')">\U0001f3ae<br>Brincar<br><span>+5 Energia</span></button>
-    <button class="action-btn" id="btn-dormir" onclick="acao('dormir')">\U0001f4a4<br>Dormir</button>
-    <button class="action-btn action-btn-heal" id="btn-curar" onclick="acao('curar')">\U0001f48a<br>Curar</button>
-    <button class="action-btn" onclick="abrirLoja()">\U0001f6d2<br>Loja</button>
-    <button class="action-btn" onclick="abrirCaca()">\u2600\ufe0f<br>Ca\u00e7a ao Sol</button>
-    <button class="action-btn" onclick="abrirOpcoes()">\u2699\ufe0f<br>Op\u00e7\u00f5es</button>
-   </div>
-   <p id="save-notice" class="hidden"></p>
-  </main>
- </section>
- <div id="modal" class="hidden"><div id="modal-card" class="card"></div></div>
-</div>
-<script src="dados.js"></script><script src="save.js"></script><script src="jogo.js"></script><script src="ui.js"></script>
-</body></html>
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Tamagoshi Vinkigs Skoll</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="app"></div>
+<script src="dados.js"><\/script>
+<script src="save.js"><\/script>
+<script src="jogo.js"><\/script>
+<script src="ui.js"><\/script>
+</body>
+</html>

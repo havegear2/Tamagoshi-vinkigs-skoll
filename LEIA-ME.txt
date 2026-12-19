@@ -1,0 +1,28 @@
+TAMAGOSHI VINKIGS SKOLL - VERSAO ZIP MODULAR (100% OFFLINE)
+Criado por: Ewerton Barros
+
+COMO ABRIR
+Descompacte o ZIP inteiro numa pasta e abra o index.html no navegador.
+Nao precisa de internet nem de servidor: nao usa CDN nem fonte externa.
+Mantenha todos os arquivos e a pasta img/ juntos, na mesma pasta.
+
+ESTRUTURA
+  index.html  - so a estrutura e as chamadas dos arquivos
+  style.css   - visual, layout de tela unica e animacoes
+  dados.js    - dados: monstros das 3 areas, itens, precos, missoes, evolucoes
+  save.js     - save local (chaves vinkigs_save e vinkigs_nome), autosave
+  jogo.js     - regras: decay, doenca, sono, Wave automatica (7 lutas), upgrades, itens
+  ui.js       - telas: capa, tutorial, nome, casa, loja, Wave, missoes, opcoes
+  img/        - 56 imagens (sprites e fundos)
+
+LINHAS
+  index.html: 16 linhas
+  style.css: 260 linhas
+  dados.js: 160 linhas
+  save.js: 89 linhas
+  jogo.js: 791 linhas
+  ui.js: 920 linhas
+  TOTAL: 2236 linhas (limite 2.500)
+
+APK
+Use esta pasta/ZIP no conversor HTML para APK, com index.html como entrada.
